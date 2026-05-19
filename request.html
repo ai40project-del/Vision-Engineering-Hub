@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit Request</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.8)),
+url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80');
+background-size:cover;
+background-position:center;
+padding:20px;
+}
+
+.form-container{
+width:420px;
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.form-container h2{
+text-align:center;
+margin-bottom:20px;
+color:#0f172a;
+font-size:28px;
+}
+
+form select,
+form textarea,
+form input{
+width:100%;
+padding:14px;
+margin-bottom:15px;
+border:1px solid #cbd5e1;
+border-radius:10px;
+font-size:15px;
+outline:none;
+transition:.3s;
+}
+
+form textarea{
+height:120px;
+resize:none;
+}
+
+form select:focus,
+form textarea:focus,
+form input:focus{
+border-color:#2563eb;
+box-shadow:0 0 5px rgba(37,99,235,.3);
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+background:#2563eb;
+color:white;
+font-size:16px;
+font-weight:bold;
+border-radius:10px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#1d4ed8;
+transform:translateY(-2px);
+}
+
+.note{
+text-align:center;
+font-size:12px;
+color:#64748b;
+margin-top:10px;
+}
+
+.logo{
+text-align:center;
+font-size:26px;
+font-weight:bold;
+color:#2563eb;
+margin-bottom:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="form-container">
+
+<div class="logo">🏗 Vision Engineering Hub</div>
+
+<h2>Submit New Request</h2>
+
+<form>
+
+<select>
+<option>Select Service</option>
+<option>Architectural Design</option>
+<option>Interior Design</option>
+<option>3D Design</option>
+<option>Electrical Plans</option>
+</select>
+
+<textarea placeholder="Project Details (Describe your idea...)"></textarea>
+
+<input type="text" placeholder="Project Location">
+
+<input type="file">
+
+<button type="submit">Submit Request</button>
+
+</form>
+
+<div class="note">
+You will receive a response within 24 hours
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notifications - Vision Engineering Hub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#eef3f9;
+}
+
+/* HEADER */
+header{
+background:#0f172a;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* PAGE */
+.container{
+padding:70px 8%;
+}
+
+h1{
+text-align:center;
+margin-bottom:40px;
+color:#0f172a;
+font-size:40px;
+}
+
+/* NOTIFICATIONS */
+.list{
+max-width:800px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.notification{
+background:white;
+padding:18px 20px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+border-left:5px solid #2563eb;
+display:flex;
+align-items:center;
+gap:10px;
+transition:.3s;
+font-size:15px;
+color:#334155;
+}
+
+.notification:hover{
+transform:translateX(6px);
+background:#f8fafc;
+}
+
+.notification::before{
+content:"🔔";
+font-size:18px;
+}
+
+.success{ border-left-color:#16a34a; }
+.warning{ border-left-color:#f59e0b; }
+.info{ border-left-color:#2563eb; }
+
+/* FOOTER */
+footer{
+margin-top:60px;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+h1{
+font-size:28px;
+}
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">🏗 Vision Engineering Hub</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="tracking.html">Tracking</a>
+<a href="chat.html">Chat</a>
+<a href="booking.html">Booking</a>
+<a href="payments.html">Payments</a>
+<a href="notifications.html">Notifications</a>
+<a href="reviews.html">Reviews</a>
+<a href="login.html">Login</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>Notifications</h1>
+
+<div class="list">
+
+<div class="notification info">
+Your order has been accepted successfully.
+</div>
+
+<div class="notification success">
+New project update has been uploaded.
+</div>
+
+<div class="notification warning">
+Meeting reminder: Tomorrow at 5 PM.
+</div>
+
+<div class="notification info">
+New message from engineer.
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Vision Engineering Hub
+</footer>
+
+</body>
+</html>

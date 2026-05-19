@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Vision Engineering Hub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#eef3f9;
+}
+
+header{
+background:#0f172a;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* HERO */
+.hero{
+height:35vh;
+background:linear-gradient(rgba(15,23,42,.7),rgba(15,23,42,.7)),
+url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+/* TYPES */
+.types{
+padding:60px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.type-card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+cursor:pointer;
+text-decoration:none;
+color:#0f172a;
+}
+
+.type-card:hover{
+transform:translateY(-6px);
+background:#f1f5f9;
+}
+
+.type-card h3{
+color:#2563eb;
+margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+margin-top:60px;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">🏗 Vision Engineering Hub</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="tracking.html">Tracking</a>
+<a href="chat.html">Chat</a>
+<a href="booking.html">Booking</a>
+<a href="payments.html">Payments</a>
+<a href="notifications.html">Notifications</a>
+<a href="reviews.html">Reviews</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<h1>Our Portfolio</h1>
+</section>
+
+<!-- TYPES -->
+<section class="types">
+
+<a href="portfolio-architectural.html" class="type-card">
+<h3>Architectural Design</h3>
+<p>Modern villas & building designs</p>
+</a>
+
+<a href="portfolio-interior.html" class="type-card">
+<h3>Interior Design</h3>
+<p>Luxury modern interiors</p>
+</a>
+
+<a href="portfolio-mep.html" class="type-card">
+<h3>Electrical & Plumbing</h3>
+<p>Engineering systems (MEP)</p>
+</a>
+
+<a href="portfolio-3d.html" class="type-card">
+<h3>3D Visualization</h3>
+<p>Realistic architectural rendering</p>
+</a>
+
+</section>
+
+<footer>
+© 2026 Vision Engineering Hub
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - Vision Engineering Hub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#eef3f9;
+color:#1e293b;
+}
+
+/* HEADER */
+header{
+background:#0f172a;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* HERO */
+.hero{
+height:40vh;
+background:linear-gradient(rgba(15,23,42,.75),rgba(15,23,42,.75)),
+url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+/* SERVICES */
+.services{
+padding:70px 8%;
+text-align:center;
+}
+
+.services h2{
+font-size:32px;
+margin-bottom:40px;
+color:#0f172a;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+text-align:left;
+}
+
+.card-content h3{
+color:#2563eb;
+margin-bottom:10px;
+}
+
+.card-content p{
+color:#475569;
+font-size:14px;
+line-height:1.6;
+}
+
+.info{
+margin-top:10px;
+font-weight:bold;
+color:#0f172a;
+}
+
+.time{
+color:#16a34a;
+font-weight:bold;
+margin-top:5px;
+}
+
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:12px 20px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:10px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#1d4ed8;
+}
+
+footer{
+margin-top:60px;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">🏗 Vision Engineering Hub</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="tracking.html">Tracking</a>
+<a href="chat.html">Chat</a>
+<a href="booking.html">Booking</a>
+<a href="payments.html">Payments</a>
+<a href="notifications.html">Notifications</a>
+<a href="reviews.html">Reviews</a>
+<a href="login.html">Login</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Our Engineering Services</h1>
+
+</section>
+
+<section class="services">
+
+<h2>What We Offer</h2>
+
+<div class="grid">
+
+<!-- 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80">
+<div class="card-content">
+<h3>Architectural Design</h3>
+<p>Modern villas and building architectural solutions.</p>
+<div class="info">Price: 500 OMR</div>
+<div class="time">Delivery: 7 Days</div>
+<a href="submit.html" class="btn">Request Service</a>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1200&q=80">
+<div class="card-content">
+<h3>Interior Design</h3>
+<p>Luxury and modern interior design solutions.</p>
+<div class="info">Price: 300 OMR</div>
+<div class="time">Delivery: 5 Days</div>
+<a href="submit.html" class="btn">Request Service</a>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80">
+<div class="card-content">
+<h3>Electrical & Plumbing</h3>
+<p>Complete MEP engineering plans for projects.</p>
+<div class="info">Price: 250 OMR</div>
+<div class="time">Delivery: 4 Days</div>
+<a href="submit.html" class="btn">Request Service</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Vision Engineering Hub
+</footer>
+
+</body>
+</html>

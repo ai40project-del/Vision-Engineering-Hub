@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reviews - Vision Engineering Hub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#eef3f9;
+}
+
+/* HEADER */
+header{
+background:#0f172a;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* PAGE */
+.container{
+padding:70px 8%;
+}
+
+h1{
+text-align:center;
+margin-bottom:40px;
+color:#0f172a;
+font-size:40px;
+}
+
+/* REVIEWS GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+/* CARD */
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+position:relative;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card::before{
+content:"💬";
+position:absolute;
+top:15px;
+right:15px;
+opacity:0.3;
+font-size:22px;
+}
+
+.card h3{
+color:#2563eb;
+margin-bottom:10px;
+}
+
+.stars{
+color:#f59e0b;
+margin-bottom:10px;
+font-size:18px;
+}
+
+.card p{
+color:#475569;
+line-height:1.6;
+font-size:14px;
+}
+
+/* FOOTER */
+footer{
+margin-top:60px;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+h1{
+font-size:28px;
+}
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">🏗 Vision Engineering Hub</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="tracking.html">Tracking</a>
+<a href="chat.html">Chat</a>
+<a href="booking.html">Booking</a>
+<a href="payments.html">Payments</a>
+<a href="notifications.html">Notifications</a>
+<a href="reviews.html">Reviews</a>
+<a href="login.html">Login</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>Customer Reviews</h1>
+
+<div class="grid">
+
+<div class="card">
+<h3>Mohammed Ali</h3>
+<div class="stars">★★★★★</div>
+<p>Excellent service and very professional engineering team.</p>
+</div>
+
+<div class="card">
+<h3>Fatima Hassan</h3>
+<div class="stars">★★★★★</div>
+<p>Fast delivery and amazing architectural quality.</p>
+</div>
+
+<div class="card">
+<h3>Ahmed Al Balushi</h3>
+<div class="stars">★★★★★</div>
+<p>Very organized project tracking and great communication.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Vision Engineering Hub
+</footer>
+
+</body>
+</html>

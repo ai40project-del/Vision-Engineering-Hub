@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Vision Engineering Hub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:linear-gradient(rgba(15,23,42,.85),rgba(15,23,42,.85)),
+url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+/* NAVBAR (same design as other pages) */
+header{
+background:#0f172a;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* LOGIN BOX */
+.container{
+width:380px;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+color:#0f172a;
+}
+
+.logo-box{
+text-align:center;
+font-size:24px;
+font-weight:bold;
+color:#2563eb;
+margin-bottom:10px;
+}
+
+/* INPUT */
+input{
+width:100%;
+padding:14px;
+margin-bottom:15px;
+border:1px solid #cbd5e1;
+border-radius:10px;
+outline:none;
+font-size:15px;
+}
+
+input:focus{
+border-color:#2563eb;
+box-shadow:0 0 5px rgba(37,99,235,.2);
+}
+
+/* BUTTON */
+button{
+width:100%;
+padding:14px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#1d4ed8;
+transform:translateY(-2px);
+}
+
+/* LINKS */
+.links{
+margin-top:15px;
+text-align:center;
+font-size:14px;
+}
+
+.links a{
+color:#2563eb;
+text-decoration:none;
+}
+
+.links a:hover{
+text-decoration:underline;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">🏗 Vision Engineering Hub</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="tracking.html">Tracking</a>
+<a href="chat.html">Chat</a>
+<a href="booking.html">Booking</a>
+<a href="payments.html">Payments</a>
+<a href="notifications.html">Notifications</a>
+<a href="reviews.html">Reviews</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<div class="logo-box">Vision Engineering Hub</div>
+
+<h2>Login</h2>
+
+<form>
+<input type="email" placeholder="Email" required>
+<input type="password" placeholder="Password" required>
+<button type="submit">Login</button>
+</form>
+
+<div class="links">
+<a href="register.html">Create Account</a>
+</div>
+
+</div>
+
+</body>
+</html>
